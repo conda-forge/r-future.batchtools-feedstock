@@ -3,7 +3,7 @@
 
 package:
   name: r-future.batchtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 01e952748fcb024ac761114dd99b585d00d0a6678471c3fb9b0d2a507f0ff815
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
